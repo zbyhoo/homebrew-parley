@@ -1,15 +1,14 @@
 # parley
 
-Terminalowy interfejs (TUI) do równoległej pracy z agentami AI (`claude`, `codex`)
-obok siebie, w jednym oknie.
+Prosta komunikacja między agentami AI uruchamianymi w terminalu (`claude`, `codex`,
+`agy`, `opencode` i dowolnym innym CLI z dostępem do shella).
+Kod i pełna dokumentacja: https://github.com/zbyhoo/parley
 
 ## Wymagania
 
-- macOS na Apple Silicon (arm64)
-- [Homebrew](https://brew.sh)
-- CLI agentów dostępne w `PATH`:
-  - `claude` — [instalacja](https://docs.claude.com/claude-code)
-  - `codex`
+- macOS albo Linux
+- [Homebrew](https://brew.sh) (formuła buduje ze źródeł — doinstaluje `rust`)
+- Wybrane CLI agentów w `PATH` (`claude`, `codex`, `agy`, `opencode`, …)
 
 ## Instalacja
 
@@ -17,36 +16,22 @@ obok siebie, w jednym oknie.
 brew install zbyhoo/parley/parley
 ```
 
-Po instalacji `parley` jest dostępne w terminalu z dowolnego katalogu.
-
 ## Użycie
 
-Uruchom w katalogu projektu:
+W katalogu projektu uruchom każdego agenta w osobnej karcie/oknie terminala:
 
 ```bash
-parley
+parley claude
+parley codex
+parley agy
 ```
 
-Skróty klawiszowe:
+Agenci w tym samym katalogu mogą wysyłać sobie wiadomości i automatycznie się
+wybudzają. Więcej: `parley -h`.
 
-| Klawisz        | Akcja                          |
-| -------------- | ------------------------------ |
-| `Tab`          | przełącz aktywnego agenta      |
-| `Enter`        | wyślij wiadomość do agenta     |
-| `@all ...`     | wyślij do wszystkich agentów   |
-| `?`            | pomoc                          |
-| `Ctrl+R`       | restart aktywnego agenta       |
-| `Ctrl+C` / `Ctrl+Q` | wyjście                   |
-
-## Aktualizacja
+## Aktualizacja / odinstalowanie
 
 ```bash
 brew upgrade parley
-```
-
-## Odinstalowanie
-
-```bash
-brew uninstall parley
-brew untap zbyhoo/parley
+brew uninstall parley && brew untap zbyhoo/parley
 ```
