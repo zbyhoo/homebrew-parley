@@ -1,8 +1,8 @@
 class Parley < Formula
-  desc "Peer messaging between AI agent CLIs started from your terminal"
+  desc "Peer messaging between Codex CLI, Claude Code, Pi and OpenCode"
   homepage "https://github.com/zbyhoo/parley"
-  url "https://github.com/zbyhoo/parley/archive/refs/tags/v0.6.1.tar.gz"
-  sha256 "d226835f66bd503e1db536acb2af00696cae3e28b22a583917874a18e63bcf0f"
+  url "https://github.com/zbyhoo/parley/archive/refs/tags/v0.7.0.tar.gz"
+  sha256 "c494afde206d0e0284fe22ac685cc56e0fe770cc174ddfad5472e738ca94b31d"
   license "MIT"
 
   depends_on "rust" => :build
