@@ -1,8 +1,8 @@
 class Parley < Formula
   desc "Peer messaging between Codex CLI, Claude Code, Pi and OpenCode"
   homepage "https://github.com/zbyhoo/parley"
-  url "https://github.com/zbyhoo/parley/archive/refs/tags/v0.7.1.tar.gz"
-  sha256 "5714edf64eee7c4f43dac169a3809021239821935388180ecdd07531cd84068f"
+  url "https://github.com/zbyhoo/parley/archive/refs/tags/v0.8.0.tar.gz"
+  sha256 "b1fe780163b16e85f7be5e2f6ca456223dd2b1edd6ef4cecb5659683c71f5f42"
   license "MIT"
 
   depends_on "rust" => :build
