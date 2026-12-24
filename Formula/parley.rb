@@ -1,8 +1,8 @@
 class Parley < Formula
-  desc "Peer messaging between Codex CLI, Claude Code, Pi and OpenCode"
+  desc "Terminal agent teams with Codex, Claude Code, Pi and Antigravity"
   homepage "https://github.com/zbyhoo/parley"
-  url "https://github.com/zbyhoo/parley/archive/refs/tags/v0.9.0.tar.gz"
-  sha256 "9329cba1401c3a282bcd60aefbf739b428a765a4d65d5ec5423ef2ad595f7c18"
+  url "https://github.com/zbyhoo/parley/archive/refs/tags/v0.11.0.tar.gz"
+  sha256 "ce9778c96d725600ef058fe743bb2a552fd30d030c73d8953a8a69086e86a72a"
   license "MIT"
 
   depends_on "rust" => :build
