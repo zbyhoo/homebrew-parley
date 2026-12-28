@@ -1,8 +1,8 @@
 class Parley < Formula
   desc "Terminal agent teams with Codex, Claude Code, Pi and Antigravity"
   homepage "https://github.com/zbyhoo/parley"
-  url "https://github.com/zbyhoo/parley/archive/refs/tags/v1.2.0.tar.gz"
-  sha256 "e66c7e8cb2811781a22b3c4c8a90f609c90ef0b5bad8ca928f1f7b517306cd51"
+  url "https://github.com/zbyhoo/parley/archive/refs/tags/v2.0.0.tar.gz"
+  sha256 "2277c2fc9448d19252a96e59f7be9b3d8477827dcf808b81deba4f1098a751b9"
   license "MIT"
 
   depends_on "rust" => :build
@@ -10,6 +10,13 @@ class Parley < Formula
 
   def install
     system "cargo", "install", "--bin", "parley", *std_cargo_args
+  end
+
+  def caveats
+    <<~EOS
+      Przed aktualizacją z 1.x wyłącz autostart usługi i zatrzymaj harmonogramy.
+      https://github.com/zbyhoo/parley/blob/main/docs/compatibility.md
+    EOS
   end
 
   test do
