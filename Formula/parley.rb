@@ -1,8 +1,8 @@
 class Parley < Formula
   desc "Terminal agent teams with Codex, Claude Code, Pi and Antigravity"
   homepage "https://github.com/zbyhoo/parley"
-  url "https://github.com/zbyhoo/parley/archive/refs/tags/v2.6.0.tar.gz"
-  sha256 "e543c6dfa31733815f1af86622cfaf84541c74ea02d31cb61e60dc7b95b54376"
+  url "https://github.com/zbyhoo/parley/archive/refs/tags/v2.7.0.tar.gz"
+  sha256 "6e6930c5fd5b87b62124c4ced46ea4cd25c4a940eca9069f38da7897c5feb629"
   license "MIT"
 
   depends_on "rust" => :build
